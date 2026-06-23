@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuditAI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="brand">
+                <div class="brand-icon">A</div>
+                <div>
+                    <h1>AuditAI</h1>
+                    <p>Agente auditor IA</p>
+                </div>
+            </div>
+
+            <button class="side-button active" id="btnModoChat" type="button">
+                Chat guiado
+            </button>
+
+            <button class="side-button" id="btnModoFormulario" type="button">
+                Formulario avanzado
+            </button>
+
+            <button class="side-button" id="btnAbrirHistorial" type="button">
+                Historial
+            </button>
+
+            <div class="sidebar-info">
+                <p>Backend activo:</p>
+                <span>Flask - RAG - Ollama - SQLite</span>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <button class="icon-button mobile-only" id="btnMenu" type="button" aria-label="Abrir menu">
+                    menu
+                </button>
+
+                <div>
+                    <h2>AuditAI</h2>
+                    <p>Agente conversacional para planes profesionales de auditoria de software</p>
+                </div>
+
+                <button class="settings-button" id="btnAbrirConfig" type="button">
+                    Configuracion
+                </button>
+            </header>
+
+            <section class="chat-view" id="chatView">
+                <div class="chat-messages" id="chatBox">
+                    <div class="message bot">
+                        <div class="message-avatar">AI</div>
+                        <div class="message-content">
+                            <p>
+                                Hola, soy <strong>AuditAI</strong>. Te ayudo a crear planes de auditoria de software usando RAG, normas ISO y modelos de IA.
+                            </p>
+                            <p>
+                                Puedes decirme algo como: <em>"quiero auditar un sistema de inventario"</em> y yo te ire guiando paso a paso.
+                            </p>
+                            <p>
+                                Escribe <strong>hola</strong> o <strong>empezar</strong> para comenzar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="composer-wrap">
+                    <div class="composer">
+                        <input
+                            type="text"
+                            id="chatInput"
+                            placeholder="Escribe tu mensaje para AuditAI..."
+                            autocomplete="off"
+                        >
+
+                        <button class="composer-icon" id="btnMiniConfig" type="button" title="Configurar IA">
+                            cfg
+                        </button>
+
+                        <button class="send-button" id="btnChatEnviar" type="button">
+                            Enviar
+                        </button>
+                    </div>
+
+                    <p class="composer-hint">
+                        Modo actual: <span id="modoActualTexto">AuditAI - equilibrado - completo</span>
+                    </p>
+                </div>
+            </section>
+
+            <section class="form-view hidden" id="formView">
+                <div class="panel">
+                    <div class="panel-header">
+                        <div>
+                            <h2>Formulario avanzado</h2>
+                            <p>Usalo si ya tienes todos los datos definidos y no quieres usar el chat guiado.</p>
+                        </div>
+                    </div>
+
+                    <form id="auditForm">
+                        <div class="grid">
+                            <div class="field">
+                                <label for="nombre">Nombre del sistema</label>
+                                <input
+                                    type="text"
+                                    id="nombre"
+                                    name="nombre"
+                                    placeholder="Ej: Sistema de Inventario"
+                                    required
+                                >
+                            </div>
+
+                            <div class="field">
+                                <label for="tipo">Tipo de sistema</label>
+                                <input
+                                    type="text"
+                                    id="tipo"
+                                    name="tipo"
+                                    placeholder="Ej: Aplicacion web"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="descripcion">Descripcion</label>
+                            <textarea
+                                id="descripcion"
+                                name="descripcion"
+                                rows="4"
+                                placeholder="Describe brevemente que hace el sistema..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="field">
+                            <label for="objetivo">Objetivo de auditoria</label>
+                            <textarea
+                                id="objetivo"
+                                name="objetivo"
+                                rows="3"
+                                placeholder="Ej: Evaluar calidad, mantenibilidad, seguridad y ciclo de vida del software."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="grid">
+                            <div class="field">
+                                <label for="proveedor">Proveedor IA</label>
+                                <select id="proveedor" name="proveedor">
+                                    <option value="ollama_local" selected>Ollama local (IA real)</option>
+                                    <option value="ollama_nube">Ollama Cloud</option>
+                                </select>
+                                <small id="proveedorHelp">Elige Ollama local o Cloud para generar el plan con IA real y RAG.</small>
+                            </div>
+
+                            <div class="field">
+                                <label for="modo_ia">Modo IA</label>
+                                <select id="modo_ia" name="modo_ia">
+                                    <option value="rapido">Rapido - gemma3:4b</option>
+                                    <option value="equilibrado" selected>Equilibrado - mistral</option>
+                                    <option value="calidad">Calidad - llama3.1:8b</option>
+                                </select>
+                                <small id="modoHelp">Solo aplica a Ollama: rapido, equilibrado o calidad.</small>
+                            </div>
+                        </div>
+
+                        <div class="actions">
+                            <button type="submit" id="btnGenerar">
+                                Generar plan manual
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="modal hidden" id="configModal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <div>
+                    <h2>Configuracion de IA</h2>
+                    <p>Define que motor de IA quieres usar para generar el plan.</p>
+                </div>
+                <button class="icon-button" id="btnCerrarConfig" type="button" aria-label="Cerrar configuracion">x</button>
+            </div>
+
+            <div class="field">
+                <label for="configProveedor">Proveedor IA</label>
+                <select id="configProveedor">
+                    <option value="ollama_local" selected>Ollama local (IA real)</option>
+                    <option value="ollama_nube">Ollama Cloud</option>
+                </select>
+                <small id="configProveedorHelp">
+                    Ollama local o Cloud usa IA real con RAG.
+                </small>
+            </div>
+
+            <div class="field">
+                <label for="configModo">Modo IA</label>
+                <select id="configModo">
+                    <option value="rapido">Rapido - gemma3:4b</option>
+                    <option value="equilibrado" selected>Equilibrado - mistral</option>
+                    <option value="calidad">Calidad - llama3.1:8b</option>
+                </select>
+                <small id="configModoHelp">
+                    Solo aplica a Ollama: rapido, equilibrado o calidad.
+                </small>
+            </div>
+
+            <div class="field hidden" id="cloudKeyBox">
+                <label for="cloudApiKey">OLLAMA_API_KEY</label>
+                <input
+                    type="password"
+                    id="cloudApiKey"
+                    placeholder="Pega tu API key de ollama.com"
+                    autocomplete="off"
+                >
+                <small id="cloudKeyEstado">La key se guarda solo en memoria mientras la app esta activa.</small>
+                <button class="secondary" id="btnGuardarCloudKey" type="button">
+                    Guardar key
+                </button>
+            </div>
+            <button id="btnGuardarConfig" type="button">
+                Guardar configuracion
+            </button>
+        </div>
+    </div>
+
+    <div class="modal hidden" id="historialModal">
+        <div class="modal-card large">
+            <div class="modal-header">
+                <div>
+                    <h2>Historial de auditorias</h2>
+                    <p>Planes guardados automaticamente en SQLite.</p>
+                </div>
+                <button class="icon-button" id="btnCerrarHistorial" type="button" aria-label="Cerrar historial">x</button>
+            </div>
+
+            <div id="historial" class="history">
+                Cargando historial...
+            </div>
+        </div>
+    </div>
+
+    <div class="modal hidden" id="detalleModal">
+        <div class="modal-card large">
+            <div class="modal-header">
+                <div>
+                    <h2 id="detalleTitulo">Plan generado</h2>
+                    <p id="detalleMeta">Plan de auditoria</p>
+                </div>
+                <button class="icon-button" id="btnCerrarDetalle" type="button" aria-label="Cerrar detalle">x</button>
+            </div>
+
+            <div class="detail-actions">
+                <button class="secondary" id="btnPdfPronto" type="button">
+                    Descargar PDF
+                </button>
+            </div>
+
+            <pre id="detallePlan" class="plan-output"></pre>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

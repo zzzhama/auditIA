@@ -1,0 +1,201 @@
+Plantilla base para plan de auditoría de software
+
+Esta plantilla sirve como referencia estructural para que AuditAI genere planes de auditoría de software.
+No debe usarse para inventar una auditoría ejecutada.
+El objetivo es planificar una auditoría futura según los datos entregados por el usuario.
+
+El plan debe incluir:
+
+1. Información general
+- Nombre del sistema.
+- Tipo de sistema.
+- Objetivo de auditoría.
+- Alcance.
+- Tipo de auditoría sugerida.
+- Responsable o auditor, si se entrega.
+
+2. Contexto del sistema
+- Descripción del sistema.
+- Tecnologías utilizadas.
+- Arquitectura.
+- Usuarios afectados.
+- Componentes críticos.
+
+3. Criterios de auditoría
+- ISO 25040 para evaluación de calidad del software.
+- ISO 12207 para ciclo de vida del software.
+- ISO 14764 para mantenimiento del software.
+- ISO 19011 como apoyo general para auditoría.
+- OWASP o ISO 27001 solo si aplica al contexto.
+
+4. Fases de auditoría de software
+- Planificación.
+- Recolección de información.
+- Diseño de evaluación.
+- Ejecución de evaluación.
+- Análisis de hallazgos.
+- Elaboración de informe.
+- Seguimiento.
+
+5. Requerimientos de evaluación
+Debe definir qué se evaluará, con qué criterio y qué evidencia se requiere.
+
+6. Diseño de evaluación
+Debe relacionar objetivo, método, evidencia requerida, criterio de aceptación y resultado esperado.
+
+7. Métodos de auditoría
+- Revisión documental.
+- Checklist.
+- Entrevistas.
+- Inspección de código.
+- Pruebas funcionales.
+- Pruebas no funcionales.
+- Análisis de riesgos.
+
+8. Evaluación de riesgos potenciales
+Debe incluir riesgos esperados, impacto, probabilidad, nivel de riesgo y medida sugerida.
+
+9. Evidencias requeridas
+No inventar evidencias reales.
+Listar evidencias que deberían solicitarse:
+- Documentación técnica.
+- Requisitos.
+- Diagramas.
+- Código fuente.
+- Casos de prueba.
+- Logs.
+- Historial de cambios.
+- Reportes de incidencias.
+
+10. Checklist
+Debe incluir preguntas evaluables por categoría.
+
+11. Cronograma sugerido
+Debe organizar la auditoría por semanas o etapas.
+
+12. Plan de acción sugerido
+Debe incluir acción, responsable, prioridad y plazo.
+
+13. Seguimiento propuesto
+Debe indicar cómo verificar avances y evidencias de cumplimiento.
+
+14. Validación de rúbrica
+Debe comprobar que el plan incluye:
+- ISO 25040, ISO 12207 e ISO 14764.
+- Fases de auditoría.
+- Requerimientos de evaluación.
+- Diseño de evaluación.
+- Métodos de auditoría.
+Plantilla de plan de auditoria de software
+
+Este documento define una estructura de referencia para generar un plan de auditoria de software. La salida debe entenderse como una planificacion previa a la ejecucion de la auditoria, no como una auditoria ya realizada.
+
+Regla principal:
+No se deben inventar hallazgos reales, evidencias reales ni resultados comprobados. El plan puede incluir riesgos potenciales, hallazgos esperados durante la ejecucion, evidencias requeridas y resultados esperados.
+
+1. Informacion general
+- Nombre del sistema.
+- Tipo de sistema.
+- Responsable o area auditada, si se conoce.
+- Objetivo del plan de auditoria.
+- Alcance preliminar.
+- Fecha de elaboracion.
+- Herramienta o agente usado para generar el plan.
+
+2. Contexto del sistema
+- Descripcion general del sistema.
+- Funciones principales.
+- Usuarios o actores relevantes.
+- Componentes o modulos conocidos.
+- Supuestos cuando la informacion sea incompleta.
+
+3. Criterios de auditoria
+- Criterios de calidad del producto software.
+- Criterios de mantenibilidad.
+- Criterios de seguridad basica.
+- Criterios de documentacion.
+- Criterios de trazabilidad entre requisitos, pruebas, cambios y evidencias.
+
+4. Normas aplicables
+- ISO/IEC 25040 como referencia para evaluacion de calidad del producto software.
+- ISO/IEC/IEEE 12207 como referencia para procesos del ciclo de vida del software.
+- ISO/IEC 14764 como referencia para mantenimiento de software.
+
+5. Metodologia
+- Revision documental.
+- Checklist basado en normas y criterios de calidad.
+- Entrevistas a responsables tecnicos o usuarios clave.
+- Inspeccion de codigo o arquitectura cuando exista acceso.
+- Revision de pruebas y evidencias.
+- Analisis de riesgos potenciales.
+
+6. Fases de auditoria
+- Planificacion.
+- Recoleccion de informacion.
+- Diseno de evaluacion.
+- Ejecucion de evaluacion.
+- Analisis de hallazgos.
+- Elaboracion de informe.
+- Seguimiento propuesto.
+
+7. Requerimientos de evaluacion
+- Definir que aspectos del software seran evaluados.
+- Definir criterios de aceptacion.
+- Definir metricas o indicadores.
+- Definir evidencias requeridas.
+- Definir responsables y restricciones.
+
+8. Diseno de evaluacion
+- Relacionar objetivos de auditoria con metodos de evaluacion.
+- Relacionar criterios con evidencias requeridas.
+- Definir tecnicas de revision.
+- Definir instrumentos como checklist, matriz de trazabilidad o tabla de evidencias.
+
+9. Riesgos potenciales
+- Documentacion incompleta.
+- Falta de trazabilidad entre requisitos, pruebas y cambios.
+- Debilidades de seguridad.
+- Codigo dificil de mantener.
+- Ausencia de evidencias de prueba.
+- Falta de plan de mantenimiento.
+
+10. Evidencias requeridas
+- Requisitos funcionales y no funcionales.
+- Manuales de usuario.
+- Documentacion tecnica.
+- Diagramas de arquitectura.
+- Codigo fuente.
+- Casos y resultados de prueba.
+- Reportes de incidencias.
+- Historial de cambios.
+- Registros de despliegue o configuracion.
+
+11. Checklist
+- Preguntas verificables sobre documentacion, calidad, seguridad, mantenibilidad, pruebas, ciclo de vida y mantenimiento.
+- Cada item debe permitir registrar cumplimiento, evidencia y observacion durante la ejecucion.
+
+12. Cronograma
+- Actividades por semana o fase.
+- Duracion estimada.
+- Responsables.
+- Entregables esperados.
+
+13. Plan de accion sugerido
+- Actividades recomendadas para ejecutar la auditoria.
+- Priorizacion de revision segun riesgo.
+- Preparacion de evidencias.
+- Coordinacion con responsables tecnicos.
+
+14. Seguimiento propuesto
+- Verificar acciones correctivas.
+- Revisar mitigacion de riesgos.
+- Registrar recomendaciones implementadas.
+- Programar una revision posterior.
+
+15. Validacion de rubrica
+- Confirmar presencia de ISO 25040, ISO 12207 e ISO 14764.
+- Confirmar fases de auditoria.
+- Confirmar requerimientos de evaluacion.
+- Confirmar diseno de evaluacion.
+- Confirmar metodos de auditoria.
+- Confirmar checklist, cronograma, evidencias requeridas y fuentes RAG.

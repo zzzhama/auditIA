@@ -1,0 +1,35 @@
+Checklist de auditoría de software
+
+Documentación:
+- ¿Existe documentación técnica actualizada?
+- ¿Existe documentación de usuario?
+- ¿Los requisitos están definidos?
+- ¿Existe documentación de arquitectura?
+
+Calidad de software:
+- ¿El sistema cumple sus requisitos funcionales?
+- ¿El sistema tiene criterios de calidad definidos?
+- ¿Se evalúa mantenibilidad?
+- ¿Se evalúa seguridad?
+- ¿Se evalúa rendimiento?
+- ¿Se evalúa usabilidad?
+
+Desarrollo:
+- ¿Existe control de versiones?
+- ¿El código sigue estándares?
+- ¿El código es legible y mantenible?
+- ¿Existen pruebas automatizadas o manuales?
+- ¿Existe gestión de incidencias?
+
+Mantenimiento:
+- ¿Existe plan de mantenimiento?
+- ¿Se registran solicitudes de cambio?
+- ¿Se realiza análisis de impacto?
+- ¿Se documentan las modificaciones?
+- ¿Se ejecutan pruebas después de cambios?
+
+Seguridad:
+- ¿Existen controles de acceso?
+- ¿Se protegen datos sensibles?
+- ¿Se revisan vulnerabilidades?
+- ¿Se registran eventos relevantes?

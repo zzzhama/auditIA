@@ -1,0 +1,105 @@
+ISO/IEC/IEEE 12207 - Procesos del ciclo de vida del software
+
+Uso en AuditAI:
+Este archivo resume conceptos relevantes para auditoria de software. No reemplaza el texto oficial de la norma; funciona como base de conocimiento academica para RAG.
+
+Proposito general:
+ISO/IEC/IEEE 12207 define un marco de procesos para el ciclo de vida del software. Sirve para evaluar si una organizacion gestiona adecuadamente actividades relacionadas con adquisicion, suministro, desarrollo, operacion, mantenimiento, soporte, gestion tecnica, aseguramiento de calidad, configuracion, verificacion, validacion y retiro.
+
+Importancia para auditoria:
+Una auditoria de software no solo revisa codigo. Tambien revisa como el software fue solicitado, desarrollado, probado, documentado, desplegado, operado, mantenido y retirado. ISO/IEC/IEEE 12207 permite ordenar la evaluacion por procesos y evidencias.
+
+Principio clave:
+La norma se basa en procesos, actividades y tareas. No obliga a usar un modelo unico de desarrollo. Puede aplicarse a cascada, incremental, agil, evolutivo, DevOps u otros enfoques, siempre que se pueda demostrar control, trazabilidad y evidencia.
+
+Grupos de procesos utiles para AuditAI:
+
+1. Procesos de acuerdo:
+- Adquisicion.
+- Suministro.
+Uso en auditoria: revisar contratos, alcance, responsabilidades, criterios de aceptacion, entregables y acuerdos entre cliente y proveedor.
+
+2. Procesos organizacionales habilitadores:
+- Gestion del modelo de ciclo de vida.
+- Gestion de infraestructura.
+- Gestion de portafolio.
+- Gestion de recursos humanos.
+- Gestion de calidad.
+- Gestion del conocimiento.
+Uso en auditoria: revisar si la organizacion tiene politicas, recursos, infraestructura, repositorios, estandares y mecanismos de mejora.
+
+3. Procesos de gestion tecnica:
+- Planificacion de proyecto.
+- Evaluacion y control del proyecto.
+- Gestion de decisiones.
+- Gestion de riesgos.
+- Gestion de configuracion.
+- Gestion de informacion.
+- Aseguramiento de calidad.
+Uso en auditoria: revisar planificacion, seguimiento, control de cambios, control de versiones, gestion de riesgos, documentacion y aseguramiento de calidad.
+
+4. Procesos tecnicos:
+- Analisis de negocio o mision.
+- Definicion de necesidades de stakeholders.
+- Definicion de requisitos del sistema/software.
+- Definicion de arquitectura.
+- Definicion de diseno.
+- Analisis del sistema.
+- Implementacion.
+- Integracion.
+- Verificacion.
+- Transicion.
+- Validacion.
+- Operacion.
+- Mantenimiento.
+- Disposicion o retiro.
+Uso en auditoria: revisar requisitos, arquitectura, diseno, codigo, pruebas, despliegue, operacion, mantenimiento y retiro del sistema.
+
+Evidencias esperadas:
+- Documento de requisitos.
+- Historias de usuario o especificaciones.
+- Arquitectura y diseno.
+- Plan de proyecto.
+- Matriz de trazabilidad.
+- Repositorio de codigo.
+- Historial de commits.
+- Versiones y releases.
+- Plan y resultados de pruebas.
+- Registro de incidencias.
+- Gestion de cambios.
+- Documentacion de despliegue.
+- Manuales tecnicos y de usuario.
+- Procedimientos de operacion.
+- Plan de mantenimiento.
+- Registro de riesgos.
+- Evidencias de verificacion y validacion.
+
+Aplicacion en un plan de auditoria:
+- Identificar que procesos del ciclo de vida aplican al sistema auditado.
+- Declarar si la evaluacion revisara desarrollo, operacion, mantenimiento o todos.
+- Relacionar cada proceso con evidencias.
+- Evaluar trazabilidad entre requisitos, diseno, implementacion, pruebas y cambios.
+- Revisar si existe gestion de configuracion y control de versiones.
+- Verificar que los cambios se registran, aprueban, implementan y prueban.
+
+Preguntas de checklist:
+- Existen requisitos definidos y aprobados?
+- Los requisitos se relacionan con casos de prueba?
+- Existe arquitectura documentada?
+- Existe control de versiones?
+- Los cambios se registran y revisan?
+- Hay evidencias de verificacion?
+- Hay evidencias de validacion con usuarios o responsables?
+- Existe gestion de riesgos?
+- Existe aseguramiento de calidad?
+- Hay procedimiento de despliegue?
+- Existe plan de mantenimiento?
+- Existe estrategia de retiro o respaldo del sistema?
+
+Relacion con otras normas:
+- ISO/IEC 25040 ayuda a estructurar la evaluacion de calidad.
+- ISO/IEC 14764 profundiza el proceso de mantenimiento.
+- ISO/IEC 25010 puede apoyar la seleccion de caracteristicas de calidad.
+
+Uso recomendado en AuditAI:
+Cuando se genere un informe, ISO/IEC/IEEE 12207 debe aparecer en la seccion de normas consideradas y debe justificar la revision de procesos del ciclo de vida, especialmente requisitos, diseno, implementacion, pruebas, operacion, mantenimiento, configuracion y calidad.

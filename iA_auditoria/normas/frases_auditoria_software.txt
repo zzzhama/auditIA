@@ -1,0 +1,24 @@
+Fases de auditoría de software
+
+Una auditoría de software puede organizarse en fases para asegurar una evaluación ordenada, objetiva y trazable.
+
+Fase 1: Planificación
+Define el objetivo, alcance, criterios, equipo auditor, recursos, fechas y metodología de auditoría.
+
+Fase 2: Recolección de información
+Consiste en recopilar documentación técnica, requisitos, arquitectura, código fuente, historial de cambios, pruebas, incidencias y evidencias del sistema.
+
+Fase 3: Diseño de evaluación
+Define cómo será evaluado el software, qué métodos se aplicarán, qué métricas se utilizarán y qué evidencias serán necesarias.
+
+Fase 4: Ejecución de evaluación
+Aplica checklist, revisión documental, revisión de código, entrevistas, pruebas funcionales y no funcionales.
+
+Fase 5: Análisis de hallazgos
+Clasifica los hallazgos según impacto, riesgo, criticidad y relación con criterios de calidad.
+
+Fase 6: Informe final
+Documenta resultados, evidencias, conclusiones, recomendaciones y plan de mejora.
+
+Fase 7: Seguimiento
+Verifica si las recomendaciones fueron implementadas y si los riesgos fueron mitigados.

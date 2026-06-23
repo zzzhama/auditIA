@@ -1,0 +1,86 @@
+ISO/IEC 25040 - Evaluacion de calidad de producto software
+
+Uso en AuditAI:
+Este archivo resume criterios utiles para que el agente construya planes de auditoria de software orientados a evaluacion de calidad. No reemplaza el texto oficial de la norma; funciona como base de conocimiento academica para RAG.
+
+Proposito general:
+ISO/IEC 25040 pertenece a la familia ISO/IEC 25000 SQuaRE, relacionada con requisitos y evaluacion de calidad de sistemas y software. Su utilidad para una auditoria es ordenar el proceso de evaluacion de un producto software: definir que se evaluara, con que criterios, como se medira, como se ejecutara la evaluacion y como se informaran los resultados.
+
+Relacion con auditoria de software:
+En una auditoria, ISO/IEC 25040 ayuda a transformar un objetivo general, por ejemplo "evaluar calidad y seguridad", en un proceso verificable. El auditor debe declarar objetivos, alcance, requisitos de evaluacion, criterios de decision, metricas, evidencias, restricciones y responsables.
+
+Fases recomendadas para el plan:
+
+1. Establecer requisitos de evaluacion:
+- Definir el proposito de la evaluacion.
+- Identificar el producto o sistema evaluado.
+- Identificar partes interesadas: desarrolladores, usuarios, responsables, cliente, mantenedores.
+- Definir caracteristicas de calidad relevantes.
+- Definir restricciones: tiempo, acceso a codigo, disponibilidad de evidencias, entorno tecnico.
+- Determinar riesgos de la evaluacion: informacion incompleta, falta de pruebas, ausencia de documentacion.
+
+2. Especificar la evaluacion:
+- Seleccionar metricas e indicadores.
+- Definir criterios de aceptacion o umbrales.
+- Definir instrumentos: checklist, pruebas, entrevistas, revision documental, inspeccion de codigo.
+- Definir como se interpretaran los resultados.
+- Asociar cada requerimiento de evaluacion con una evidencia esperada.
+
+3. Disenar la evaluacion:
+- Planificar actividades, responsables y calendario.
+- Definir recursos necesarios.
+- Definir repositorios o fuentes de evidencia.
+- Definir formato de registro de hallazgos.
+- Definir niveles de criticidad: bajo, medio, alto, critico.
+- Preparar checklist y matriz de trazabilidad.
+
+4. Ejecutar la evaluacion:
+- Recopilar evidencias.
+- Aplicar checklist.
+- Ejecutar pruebas si corresponde.
+- Revisar documentacion, codigo, arquitectura y procesos.
+- Registrar resultados de mediciones.
+- Comparar resultados con criterios definidos.
+
+5. Concluir la evaluacion:
+- Analizar resultados.
+- Identificar cumplimiento, brechas y riesgos.
+- Elaborar informe.
+- Presentar recomendaciones.
+- Registrar limitaciones de la auditoria.
+- Proponer acciones de mejora y seguimiento.
+
+Caracteristicas de calidad utiles para auditoria:
+- Adecuacion funcional: el sistema cumple lo que debe hacer.
+- Eficiencia de desempeno: uso adecuado de tiempo de respuesta, recursos y capacidad.
+- Compatibilidad: coexistencia e interoperabilidad con otros sistemas.
+- Usabilidad: facilidad de aprendizaje, operacion y accesibilidad.
+- Fiabilidad: disponibilidad, tolerancia a fallos y recuperacion.
+- Seguridad: confidencialidad, integridad, autenticacion, autorizacion y trazabilidad.
+- Mantenibilidad: modularidad, analizabilidad, modificabilidad, reutilizacion y pruebas.
+- Portabilidad: instalacion, adaptabilidad y reemplazo.
+
+Como usar ISO/IEC 25040 en un plan generado:
+- Incluir una seccion "Requerimientos de evaluacion".
+- Incluir una seccion "Diseno de evaluacion".
+- Relacionar objetivo, caracteristica de calidad, metodo, evidencia y criterio.
+- Declarar metricas o indicadores cuando sea posible.
+- Registrar criterios de aceptacion.
+- Generar una conclusion basada en evidencia, no solo opinion.
+
+Ejemplo de matriz para el informe:
+Objetivo: evaluar mantenibilidad.
+Caracteristica: mantenibilidad.
+Metodo: inspeccion de codigo y revision de arquitectura.
+Evidencia: repositorio, estructura de carpetas, dependencias, documentacion tecnica.
+Criterio: el sistema debe tener modularidad, bajo acoplamiento, documentacion minima y trazabilidad de cambios.
+
+Objetivo: evaluar seguridad.
+Caracteristica: seguridad.
+Metodo: checklist de controles, revision de autenticacion y permisos.
+Evidencia: configuracion, roles, logs, politicas de acceso.
+Criterio: acceso controlado, datos sensibles protegidos y eventos relevantes registrados.
+
+Fuentes de referencia:
+- ISO/IEC 25040, familia SQuaRE de evaluacion de calidad de sistemas y software.
+- ISO/IEC 25010 como apoyo conceptual para caracteristicas de calidad de producto y calidad en uso.

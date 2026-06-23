@@ -1,0 +1,26 @@
+Diseño de evaluación en auditoría de software
+
+El diseño de evaluación describe cómo se realizará la evaluación del software.
+
+Debe incluir:
+- Métodos de evaluación.
+- Técnicas de auditoría.
+- Instrumentos de evaluación.
+- Checklist.
+- Métricas.
+- Fuentes de evidencia.
+- Responsables.
+- Cronograma.
+- Criterios de clasificación de hallazgos.
+
+Métodos posibles:
+- Revisión documental.
+- Checklist basado en normas.
+- Inspección de código.
+- Pruebas funcionales.
+- Pruebas no funcionales.
+- Entrevistas.
+- Análisis de arquitectura.
+- Análisis de riesgos.
+
+El diseño debe relacionar cada requerimiento de evaluación con un método, una evidencia y un criterio de aceptación.

@@ -1,0 +1,32 @@
+Requerimiento de evaluación en auditoría de software
+
+El requerimiento de evaluación define qué aspectos del software serán evaluados, con qué criterios y qué evidencias se necesitan.
+
+Debe incluir:
+- Objetivo de la evaluación.
+- Alcance del sistema auditado.
+- Características de calidad a evaluar.
+- Criterios de aceptación.
+- Métricas o indicadores.
+- Evidencias requeridas.
+- Roles responsables.
+- Restricciones del proceso.
+
+Ejemplos de características a evaluar:
+- Funcionalidad.
+- Seguridad.
+- Mantenibilidad.
+- Confiabilidad.
+- Usabilidad.
+- Rendimiento.
+- Compatibilidad.
+- Portabilidad.
+
+Ejemplos de evidencias:
+- Documentación técnica.
+- Código fuente.
+- Casos de prueba.
+- Reportes de incidencias.
+- Historial de commits.
+- Manuales de usuario.
+- Configuración de despliegue.

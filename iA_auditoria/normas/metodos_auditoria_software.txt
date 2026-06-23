@@ -1,0 +1,30 @@
+Métodos de auditoría de software
+
+Marco metodológico de referencia:
+Este proceso de auditoría se basa en la norma ISO 19011 (Directrices para la auditoría de sistemas de gestión), adaptada a software. ISO 19011 define el ciclo de auditoría en etapas: inicio de la auditoría, preparación de las actividades, realización de las actividades de auditoría (revisión documental, recolección y verificación de evidencia, generación de hallazgos), preparación y distribución del informe, y finalización/seguimiento de la auditoría. Las técnicas descritas a continuación son los instrumentos concretos con los que se ejecutan estas etapas.
+
+Los métodos de auditoría de software permiten evaluar el sistema desde distintos enfoques.
+
+Revisión documental:
+Analiza documentación técnica, manuales, requisitos, casos de uso, arquitectura, diseño, pruebas y registros de cambios.
+
+Checklist basado en normas:
+Utiliza listas de verificación basadas en criterios de calidad, ciclo de vida, mantenimiento, seguridad y documentación.
+
+Entrevistas:
+Permiten obtener información de desarrolladores, administradores, usuarios clave y responsables del sistema.
+
+Inspección de código:
+Revisa legibilidad, mantenibilidad, complejidad, duplicación, estructura, estándares de codificación y posibles defectos.
+
+Pruebas funcionales:
+Verifican si el sistema cumple los requisitos funcionales definidos.
+
+Pruebas no funcionales:
+Evalúan rendimiento, seguridad, usabilidad, confiabilidad, mantenibilidad y compatibilidad.
+
+Análisis de arquitectura:
+Evalúa estructura, modularidad, dependencias, escalabilidad, seguridad y mantenibilidad del sistema.
+
+Análisis de riesgos:
+Identifica vulnerabilidades, impactos operacionales, fallos críticos y riesgos técnicos.

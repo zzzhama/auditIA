@@ -1,0 +1,154 @@
+Estructura profesional de informe de auditoría de software
+
+Un informe profesional de auditoría de software debe presentar la información de forma clara, ordenada, trazable y útil para la toma de decisiones.
+
+La estructura recomendada del informe es:
+
+1. Portada
+Debe incluir:
+- Título del informe.
+- Nombre del sistema auditado.
+- Tipo de sistema.
+- Fecha de generación.
+- Nombre del agente o herramienta utilizada.
+- Versión o identificador del informe si corresponde.
+
+2. Resumen ejecutivo
+Debe explicar de forma breve:
+- Qué sistema fue auditado.
+- Cuál fue el objetivo de la auditoría.
+- Qué aspectos fueron evaluados.
+- Principales riesgos identificados.
+- Conclusión general.
+- Recomendaciones principales.
+
+3. Alcance de la auditoría
+Debe indicar:
+- Módulos, procesos o componentes evaluados.
+- Aspectos incluidos en la auditoría.
+- Aspectos excluidos si corresponde.
+- Supuestos usados cuando falta información.
+
+4. Objetivo de auditoría
+Debe describir el propósito de la evaluación.
+Ejemplos:
+- Evaluar la calidad del software.
+- Evaluar mantenibilidad.
+- Evaluar seguridad.
+- Evaluar documentación.
+- Evaluar ciclo de vida.
+- Evaluar mantenimiento.
+- Evaluar cumplimiento de criterios de calidad.
+
+5. Normas y criterios considerados
+Debe mencionar las normas o referencias usadas:
+- ISO 25040 para evaluación de calidad de producto software.
+- ISO 12207 para procesos del ciclo de vida del software.
+- ISO 14764 para mantenimiento del software.
+- Criterios de calidad como funcionalidad, seguridad, mantenibilidad, usabilidad, confiabilidad, rendimiento, compatibilidad y portabilidad.
+
+6. Metodología de auditoría
+Debe explicar cómo se realizará la auditoría.
+Puede incluir:
+- Revisión documental.
+- Checklist basado en normas.
+- Entrevistas.
+- Inspección de código.
+- Pruebas funcionales.
+- Pruebas no funcionales.
+- Análisis de arquitectura.
+- Análisis de riesgos.
+
+7. Requerimientos de evaluación
+Debe definir qué se evaluará y con qué criterios.
+Debe incluir:
+- Características de calidad a evaluar.
+- Criterios de aceptación.
+- Métricas o indicadores.
+- Evidencias requeridas.
+- Responsables.
+- Restricciones.
+
+8. Diseño de evaluación
+Debe relacionar cada objetivo de evaluación con:
+- Método de evaluación.
+- Evidencia esperada.
+- Criterio de aceptación.
+- Instrumento de evaluación.
+- Responsable.
+- Resultado esperado.
+
+9. Fases del plan de auditoría
+Debe organizar la auditoría en fases:
+- Planificación.
+- Recolección de información.
+- Diseño de evaluación.
+- Ejecución de evaluación.
+- Análisis de hallazgos.
+- Informe final.
+- Seguimiento.
+
+10. Evidencias esperadas
+Debe listar las evidencias necesarias:
+- Documentación técnica.
+- Requisitos funcionales y no funcionales.
+- Diagramas de arquitectura.
+- Código fuente.
+- Casos de prueba.
+- Reportes de incidencias.
+- Historial de cambios.
+- Manuales.
+- Configuración de despliegue.
+- Registros de mantenimiento.
+
+11. Checklist de auditoría
+Debe incluir preguntas evaluables organizadas por categoría:
+- Documentación.
+- Calidad de software.
+- Seguridad.
+- Mantenibilidad.
+- Desarrollo.
+- Pruebas.
+- Mantenimiento.
+- Gestión de cambios.
+
+12. Cronograma sugerido
+Debe proponer una planificación temporal.
+Ejemplo:
+- Semana 1: planificación y recopilación de información.
+- Semana 2: revisión documental y entrevistas.
+- Semana 3: inspección técnica, checklist y pruebas.
+- Semana 4: análisis de hallazgos e informe final.
+
+13. Hallazgos esperados o posibles riesgos
+Debe indicar posibles hallazgos según el tipo de sistema:
+- Falta de documentación.
+- Ausencia de pruebas.
+- Código difícil de mantener.
+- Riesgos de seguridad.
+- Mala gestión de cambios.
+- Falta de plan de mantenimiento.
+- Bajo cumplimiento de requisitos.
+
+14. Recomendaciones
+Debe entregar acciones concretas:
+- Mejorar documentación.
+- Implementar pruebas.
+- Definir plan de mantenimiento.
+- Fortalecer seguridad.
+- Establecer control de cambios.
+- Mejorar trazabilidad.
+- Aplicar métricas de calidad.
+
+15. Conclusión
+Debe cerrar el informe indicando:
+- Estado general esperado del sistema.
+- Valor de la auditoría.
+- Próximos pasos recomendados.
+
+16. Anexos
+Puede incluir:
+- Fuentes RAG utilizadas.
+- Validación de rúbrica.
+- Checklist completo.
+- Detalle de criterios.

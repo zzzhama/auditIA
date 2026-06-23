@@ -1,0 +1,107 @@
+ISO/IEC 14764 - Mantenimiento del software
+
+Uso en AuditAI:
+Este archivo resume conceptos relevantes para auditoria de mantenimiento de software. No reemplaza el texto oficial de la norma; funciona como base de conocimiento academica para RAG.
+
+Proposito general:
+ISO/IEC 14764 se centra en el proceso de mantenimiento del software. Es util para evaluar como una organizacion corrige, adapta, mejora y previene problemas en un producto software existente, manteniendo su integridad y continuidad operacional.
+
+Relacion con ISO/IEC 12207:
+El mantenimiento forma parte del ciclo de vida del software. ISO/IEC 14764 profundiza en la planificacion, ejecucion, control, revision y cierre de actividades de mantenimiento.
+
+Tipos de mantenimiento:
+
+1. Mantenimiento correctivo:
+Correccion de defectos encontrados en operacion o pruebas. En auditoria se revisan incidencias, bugs, tiempos de respuesta, causa raiz y pruebas posteriores.
+
+2. Mantenimiento adaptativo:
+Modificaciones para adaptar el software a cambios del entorno: sistema operativo, navegador, base de datos, regulacion, infraestructura, integraciones o dependencias.
+
+3. Mantenimiento perfectivo:
+Mejoras funcionales o de rendimiento solicitadas por usuarios o responsables. En auditoria se revisa priorizacion, aprobacion, impacto y trazabilidad.
+
+4. Mantenimiento preventivo:
+Cambios destinados a reducir fallos futuros, deuda tecnica, obsolescencia, vulnerabilidades o baja mantenibilidad.
+
+Actividades principales para auditar:
+
+1. Implementacion del proceso de mantenimiento:
+- Definir responsable de mantenimiento.
+- Documentar estrategia y procedimientos.
+- Establecer plan de mantenimiento.
+- Definir herramientas, repositorios y mecanismos de seguimiento.
+- Definir niveles de servicio cuando corresponda.
+
+2. Analisis de problemas y modificaciones:
+- Registrar solicitudes de cambio o reportes de problema.
+- Clasificar impacto, urgencia, criticidad y alcance.
+- Analizar efectos sobre componentes, interfaces, datos y documentacion.
+- Estimar esfuerzo, riesgo y prioridad.
+
+3. Implementacion de modificaciones:
+- Modificar codigo, configuracion, datos o documentacion.
+- Mantener control de versiones.
+- Aplicar revision tecnica.
+- Actualizar pruebas.
+- Documentar cambios realizados.
+
+4. Revision y aceptacion:
+- Verificar que el cambio soluciona el problema o cumple la mejora.
+- Ejecutar pruebas de regresion.
+- Validar con usuarios o responsables.
+- Actualizar registros de mantenimiento.
+
+5. Migracion o transicion:
+- Planificar cambios de version, plataforma o infraestructura.
+- Proteger datos.
+- Comunicar impactos.
+- Preparar plan de respaldo y reversa.
+
+6. Retiro:
+- Planificar descontinuacion del software.
+- Preservar datos necesarios.
+- Comunicar a usuarios.
+- Cerrar dependencias operativas.
+
+Evidencias esperadas:
+- Plan de mantenimiento.
+- Procedimientos de mantenimiento.
+- Registro de incidencias.
+- Solicitudes de cambio.
+- Analisis de impacto.
+- Priorizacion de cambios.
+- Historial de versiones.
+- Commits o registros de modificacion.
+- Pruebas de regresion.
+- Informes de aceptacion.
+- Documentacion actualizada.
+- Manual de mantenimiento.
+- Registro de problemas recurrentes.
+- Plan de respaldo y recuperacion.
+
+Preguntas de checklist:
+- Existe plan de mantenimiento?
+- Hay responsable definido para mantenimiento?
+- Las incidencias se registran formalmente?
+- Las solicitudes de cambio tienen analisis de impacto?
+- Los cambios se prueban antes de pasar a produccion?
+- Se actualiza documentacion despues de modificar el sistema?
+- Existe control de versiones?
+- Se clasifican cambios correctivos, adaptativos, perfectivos y preventivos?
+- Se miden tiempos de resolucion?
+- Se gestionan riesgos de cambios?
+- Existe plan de reversa ante fallos?
+- Se revisa deuda tecnica?
+
+Indicadores utiles:
+- Tiempo promedio de resolucion de incidencias.
+- Cantidad de defectos recurrentes.
+- Porcentaje de cambios con pruebas asociadas.
+- Porcentaje de cambios con documentacion actualizada.
+- Cantidad de solicitudes de cambio abiertas/cerradas.
+- Nivel de cumplimiento de SLA si aplica.
+- Frecuencia de cambios urgentes.
+- Defectos introducidos por cambios.
+
+Uso recomendado en AuditAI:
+En informes de auditoria, ISO/IEC 14764 debe justificar la revision del mantenimiento del software: gestion de incidencias, solicitudes de cambio, analisis de impacto, pruebas de regresion, documentacion, responsables y continuidad operacional.
