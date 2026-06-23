@@ -1,2 +1,2 @@
 # auditIA
-un chatbot guiado para crear auditorias de software
+un chatbot local guiado para crear auditorias de software
